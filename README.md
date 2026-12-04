@@ -23,6 +23,7 @@
 ### 📫 Connect With Me
 
 - GitHub: You're already here! 😄
+- EMail:omxkhadkikar@gmail.com
 
 ⭐ *"Learning, coding, and growing one step at a time!"*
 
