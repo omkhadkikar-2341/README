@@ -1,4 +1,4 @@
-# README
+# ABOUTMEME
 # Hi there! 👋 I'm Om Khadkikar a Computer Science Student
 
 🎓 First-Year Computer Science Student
